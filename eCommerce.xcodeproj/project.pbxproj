@@ -12,6 +12,11 @@
 		189E313422433C8600B5DB23 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E313222433C8600B5DB23 /* Main.storyboard */; };
 		189E313622433C8800B5DB23 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 189E313522433C8800B5DB23 /* Assets.xcassets */; };
 		189E313922433C8800B5DB23 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E313722433C8800B5DB23 /* LaunchScreen.storyboard */; };
+		189E314722433D1400B5DB23 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E314622433D1400B5DB23 /* AppDelegate.swift */; };
+		189E314922433D1400B5DB23 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E314822433D1400B5DB23 /* ViewController.swift */; };
+		189E314C22433D1400B5DB23 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E314A22433D1400B5DB23 /* Main.storyboard */; };
+		189E315122433D1400B5DB23 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E314F22433D1400B5DB23 /* LaunchScreen.storyboard */; };
+		189E315722433DBA00B5DB23 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 189E313522433C8800B5DB23 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -22,10 +27,23 @@
 		189E313522433C8800B5DB23 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		189E313822433C8800B5DB23 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		189E313A22433C8800B5DB23 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		189E314422433D1300B5DB23 /* eCommerceAdmin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = eCommerceAdmin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		189E314622433D1400B5DB23 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		189E314822433D1400B5DB23 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		189E314B22433D1400B5DB23 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		189E315022433D1400B5DB23 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		189E315222433D1400B5DB23 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		189E312822433C8600B5DB23 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189E314122433D1300B5DB23 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -38,7 +56,9 @@
 		189E312222433C8500B5DB23 = {
 			isa = PBXGroup;
 			children = (
+				189E315622433D4200B5DB23 /* Shared */,
 				189E312D22433C8600B5DB23 /* eCommerce */,
+				189E314522433D1400B5DB23 /* eCommerceAdmin */,
 				189E312C22433C8600B5DB23 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -47,6 +67,7 @@
 			isa = PBXGroup;
 			children = (
 				189E312B22433C8600B5DB23 /* eCommerce.app */,
+				189E314422433D1300B5DB23 /* eCommerceAdmin.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -57,11 +78,30 @@
 				189E312E22433C8600B5DB23 /* AppDelegate.swift */,
 				189E313022433C8600B5DB23 /* ViewController.swift */,
 				189E313222433C8600B5DB23 /* Main.storyboard */,
-				189E313522433C8800B5DB23 /* Assets.xcassets */,
 				189E313722433C8800B5DB23 /* LaunchScreen.storyboard */,
 				189E313A22433C8800B5DB23 /* Info.plist */,
 			);
 			path = eCommerce;
+			sourceTree = "<group>";
+		};
+		189E314522433D1400B5DB23 /* eCommerceAdmin */ = {
+			isa = PBXGroup;
+			children = (
+				189E314622433D1400B5DB23 /* AppDelegate.swift */,
+				189E314822433D1400B5DB23 /* ViewController.swift */,
+				189E314A22433D1400B5DB23 /* Main.storyboard */,
+				189E314F22433D1400B5DB23 /* LaunchScreen.storyboard */,
+				189E315222433D1400B5DB23 /* Info.plist */,
+			);
+			path = eCommerceAdmin;
+			sourceTree = "<group>";
+		};
+		189E315622433D4200B5DB23 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				189E313522433C8800B5DB23 /* Assets.xcassets */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -84,6 +124,23 @@
 			productReference = 189E312B22433C8600B5DB23 /* eCommerce.app */;
 			productType = "com.apple.product-type.application";
 		};
+		189E314322433D1300B5DB23 /* eCommerceAdmin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 189E315322433D1400B5DB23 /* Build configuration list for PBXNativeTarget "eCommerceAdmin" */;
+			buildPhases = (
+				189E314022433D1300B5DB23 /* Sources */,
+				189E314122433D1300B5DB23 /* Frameworks */,
+				189E314222433D1300B5DB23 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = eCommerceAdmin;
+			productName = eCommerceAdmin;
+			productReference = 189E314422433D1300B5DB23 /* eCommerceAdmin.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -95,6 +152,9 @@
 				ORGANIZATIONNAME = "christian landa";
 				TargetAttributes = {
 					189E312A22433C8600B5DB23 = {
+						CreatedOnToolsVersion = 10.1;
+					};
+					189E314322433D1300B5DB23 = {
 						CreatedOnToolsVersion = 10.1;
 					};
 				};
@@ -113,6 +173,7 @@
 			projectRoot = "";
 			targets = (
 				189E312A22433C8600B5DB23 /* eCommerce */,
+				189E314322433D1300B5DB23 /* eCommerceAdmin */,
 			);
 		};
 /* End PBXProject section */
@@ -128,6 +189,16 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		189E314222433D1300B5DB23 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				189E315122433D1400B5DB23 /* LaunchScreen.storyboard in Resources */,
+				189E315722433DBA00B5DB23 /* Assets.xcassets in Resources */,
+				189E314C22433D1400B5DB23 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -137,6 +208,15 @@
 			files = (
 				189E313122433C8600B5DB23 /* ViewController.swift in Sources */,
 				189E312F22433C8600B5DB23 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189E314022433D1300B5DB23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				189E314922433D1400B5DB23 /* ViewController.swift in Sources */,
+				189E314722433D1400B5DB23 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -155,6 +235,22 @@
 			isa = PBXVariantGroup;
 			children = (
 				189E313822433C8800B5DB23 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		189E314A22433D1400B5DB23 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				189E314B22433D1400B5DB23 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		189E314F22433D1400B5DB23 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				189E315022433D1400B5DB23 /* Base */,
 			);
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
@@ -314,6 +410,42 @@
 			};
 			name = Release;
 		};
+		189E315422433D1400B5DB23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZFRU6SA44A;
+				INFOPLIST_FILE = eCommerceAdmin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.poquito.eCommerceAdmin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		189E315522433D1400B5DB23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZFRU6SA44A;
+				INFOPLIST_FILE = eCommerceAdmin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.poquito.eCommerceAdmin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -331,6 +463,15 @@
 			buildConfigurations = (
 				189E313E22433C8800B5DB23 /* Debug */,
 				189E313F22433C8800B5DB23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		189E315322433D1400B5DB23 /* Build configuration list for PBXNativeTarget "eCommerceAdmin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				189E315422433D1400B5DB23 /* Debug */,
+				189E315522433D1400B5DB23 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
