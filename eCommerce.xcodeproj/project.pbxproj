@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		181D54292246AC27007573ED /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181D54282246AC27007573ED /* Extensions.swift */; };
+		181D542B2246BA32007573ED /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181D542A2246BA32007573ED /* Constants.swift */; };
+		181D542E2246BD92007573ED /* RoundedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181D542D2246BD92007573ED /* RoundedViews.swift */; };
 		189E312F22433C8600B5DB23 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E312E22433C8600B5DB23 /* AppDelegate.swift */; };
 		189E313122433C8600B5DB23 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E313022433C8600B5DB23 /* ViewController.swift */; };
 		189E313422433C8600B5DB23 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E313222433C8600B5DB23 /* Main.storyboard */; };
@@ -17,9 +20,19 @@
 		189E314C22433D1400B5DB23 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E314A22433D1400B5DB23 /* Main.storyboard */; };
 		189E315122433D1400B5DB23 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E314F22433D1400B5DB23 /* LaunchScreen.storyboard */; };
 		189E315722433DBA00B5DB23 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 189E313522433C8800B5DB23 /* Assets.xcassets */; };
+		189E315922434A9F00B5DB23 /* LoginStoryboard.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 189E315822434A9F00B5DB23 /* LoginStoryboard.storyboard */; };
+		189E315B224475B200B5DB23 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 189E315A224475B200B5DB23 /* GoogleService-Info.plist */; };
+		189E315D2244791900B5DB23 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 189E315C2244791900B5DB23 /* GoogleService-Info.plist */; };
+		189E316322447DDD00B5DB23 /* loginVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E316222447DDD00B5DB23 /* loginVC.swift */; };
+		189E316522447DFA00B5DB23 /* RegisterVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E316422447DFA00B5DB23 /* RegisterVC.swift */; };
+		819D92F2BE9E763811C72AB9 /* Pods_eCommerce.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C4184CF60A770EA5D264D42C /* Pods_eCommerce.framework */; };
+		EF161867852A606BB3E47F5A /* Pods_eCommerceAdmin.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E9519D075084DA0B62A5666A /* Pods_eCommerceAdmin.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		181D54282246AC27007573ED /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		181D542A2246BA32007573ED /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		181D542D2246BD92007573ED /* RoundedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundedViews.swift; sourceTree = "<group>"; };
 		189E312B22433C8600B5DB23 /* eCommerce.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = eCommerce.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		189E312E22433C8600B5DB23 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		189E313022433C8600B5DB23 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -33,6 +46,17 @@
 		189E314B22433D1400B5DB23 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		189E315022433D1400B5DB23 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		189E315222433D1400B5DB23 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		189E315822434A9F00B5DB23 /* LoginStoryboard.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LoginStoryboard.storyboard; sourceTree = "<group>"; };
+		189E315A224475B200B5DB23 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		189E315C2244791900B5DB23 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		189E316222447DDD00B5DB23 /* loginVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = loginVC.swift; sourceTree = "<group>"; };
+		189E316422447DFA00B5DB23 /* RegisterVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterVC.swift; sourceTree = "<group>"; };
+		1BF3488EFCD13E55C6095437 /* Pods-eCommerce.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-eCommerce.release.xcconfig"; path = "Target Support Files/Pods-eCommerce/Pods-eCommerce.release.xcconfig"; sourceTree = "<group>"; };
+		461E3B04A8CAF82CBA367E59 /* Pods-eCommerceAdmin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-eCommerceAdmin.release.xcconfig"; path = "Target Support Files/Pods-eCommerceAdmin/Pods-eCommerceAdmin.release.xcconfig"; sourceTree = "<group>"; };
+		56B2868F6EF0737E6C206969 /* Pods-eCommerce.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-eCommerce.debug.xcconfig"; path = "Target Support Files/Pods-eCommerce/Pods-eCommerce.debug.xcconfig"; sourceTree = "<group>"; };
+		C4184CF60A770EA5D264D42C /* Pods_eCommerce.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_eCommerce.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D72FF2FB74D2985CD1AC44E8 /* Pods-eCommerceAdmin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-eCommerceAdmin.debug.xcconfig"; path = "Target Support Files/Pods-eCommerceAdmin/Pods-eCommerceAdmin.debug.xcconfig"; sourceTree = "<group>"; };
+		E9519D075084DA0B62A5666A /* Pods_eCommerceAdmin.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_eCommerceAdmin.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +64,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				819D92F2BE9E763811C72AB9 /* Pods_eCommerce.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,12 +72,30 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EF161867852A606BB3E47F5A /* Pods_eCommerceAdmin.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		181D54272246AA28007573ED /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				181D54282246AC27007573ED /* Extensions.swift */,
+				181D542A2246BA32007573ED /* Constants.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		181D542C2246BD7E007573ED /* View */ = {
+			isa = PBXGroup;
+			children = (
+				181D542D2246BD92007573ED /* RoundedViews.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
 		189E312222433C8500B5DB23 = {
 			isa = PBXGroup;
 			children = (
@@ -60,6 +103,8 @@
 				189E312D22433C8600B5DB23 /* eCommerce */,
 				189E314522433D1400B5DB23 /* eCommerceAdmin */,
 				189E312C22433C8600B5DB23 /* Products */,
+				BA27194F3C3097C6340827C3 /* Pods */,
+				282E39CD654D7C60B69C4923 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -75,10 +120,11 @@
 		189E312D22433C8600B5DB23 /* eCommerce */ = {
 			isa = PBXGroup;
 			children = (
-				189E312E22433C8600B5DB23 /* AppDelegate.swift */,
-				189E313022433C8600B5DB23 /* ViewController.swift */,
-				189E313222433C8600B5DB23 /* Main.storyboard */,
-				189E313722433C8800B5DB23 /* LaunchScreen.storyboard */,
+				189E316022447D6000B5DB23 /* Model */,
+				189E315F22447D5700B5DB23 /* View */,
+				189E315E22447D4D00B5DB23 /* Controller */,
+				189E316122447D6A00B5DB23 /* Storyboards */,
+				189E315A224475B200B5DB23 /* GoogleService-Info.plist */,
 				189E313A22433C8800B5DB23 /* Info.plist */,
 			);
 			path = eCommerce;
@@ -91,6 +137,7 @@
 				189E314822433D1400B5DB23 /* ViewController.swift */,
 				189E314A22433D1400B5DB23 /* Main.storyboard */,
 				189E314F22433D1400B5DB23 /* LaunchScreen.storyboard */,
+				189E315C2244791900B5DB23 /* GoogleService-Info.plist */,
 				189E315222433D1400B5DB23 /* Info.plist */,
 			);
 			path = eCommerceAdmin;
@@ -99,9 +146,66 @@
 		189E315622433D4200B5DB23 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
+				181D542C2246BD7E007573ED /* View */,
+				181D54272246AA28007573ED /* Utils */,
 				189E313522433C8800B5DB23 /* Assets.xcassets */,
 			);
 			path = Shared;
+			sourceTree = "<group>";
+		};
+		189E315E22447D4D00B5DB23 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				189E316222447DDD00B5DB23 /* loginVC.swift */,
+				189E312E22433C8600B5DB23 /* AppDelegate.swift */,
+				189E313022433C8600B5DB23 /* ViewController.swift */,
+				189E316422447DFA00B5DB23 /* RegisterVC.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		189E315F22447D5700B5DB23 /* View */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		189E316022447D6000B5DB23 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		189E316122447D6A00B5DB23 /* Storyboards */ = {
+			isa = PBXGroup;
+			children = (
+				189E313222433C8600B5DB23 /* Main.storyboard */,
+				189E315822434A9F00B5DB23 /* LoginStoryboard.storyboard */,
+				189E313722433C8800B5DB23 /* LaunchScreen.storyboard */,
+			);
+			path = Storyboards;
+			sourceTree = "<group>";
+		};
+		282E39CD654D7C60B69C4923 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C4184CF60A770EA5D264D42C /* Pods_eCommerce.framework */,
+				E9519D075084DA0B62A5666A /* Pods_eCommerceAdmin.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BA27194F3C3097C6340827C3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				56B2868F6EF0737E6C206969 /* Pods-eCommerce.debug.xcconfig */,
+				1BF3488EFCD13E55C6095437 /* Pods-eCommerce.release.xcconfig */,
+				D72FF2FB74D2985CD1AC44E8 /* Pods-eCommerceAdmin.debug.xcconfig */,
+				461E3B04A8CAF82CBA367E59 /* Pods-eCommerceAdmin.release.xcconfig */,
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -111,9 +215,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 189E313D22433C8800B5DB23 /* Build configuration list for PBXNativeTarget "eCommerce" */;
 			buildPhases = (
+				07C3390852D920D137A306EB /* [CP] Check Pods Manifest.lock */,
 				189E312722433C8600B5DB23 /* Sources */,
 				189E312822433C8600B5DB23 /* Frameworks */,
 				189E312922433C8600B5DB23 /* Resources */,
+				A93D4FB19597513219F311FA /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -128,9 +234,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 189E315322433D1400B5DB23 /* Build configuration list for PBXNativeTarget "eCommerceAdmin" */;
 			buildPhases = (
+				B8A3DC81417656E364AC705B /* [CP] Check Pods Manifest.lock */,
 				189E314022433D1300B5DB23 /* Sources */,
 				189E314122433D1300B5DB23 /* Frameworks */,
 				189E314222433D1300B5DB23 /* Resources */,
+				22AF9C2EA9003D68BD4A3F3F /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -186,6 +294,8 @@
 				189E313922433C8800B5DB23 /* LaunchScreen.storyboard in Resources */,
 				189E313622433C8800B5DB23 /* Assets.xcassets in Resources */,
 				189E313422433C8600B5DB23 /* Main.storyboard in Resources */,
+				189E315922434A9F00B5DB23 /* LoginStoryboard.storyboard in Resources */,
+				189E315B224475B200B5DB23 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -196,18 +306,161 @@
 				189E315122433D1400B5DB23 /* LaunchScreen.storyboard in Resources */,
 				189E315722433DBA00B5DB23 /* Assets.xcassets in Resources */,
 				189E314C22433D1400B5DB23 /* Main.storyboard in Resources */,
+				189E315D2244791900B5DB23 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		07C3390852D920D137A306EB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-eCommerce-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		22AF9C2EA9003D68BD4A3F3F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-eCommerceAdmin/Pods-eCommerceAdmin-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/BoringSSL-GRPC/openssl_grpc.framework",
+				"${BUILT_PRODUCTS_DIR}/CodableFirebase/CodableFirebase.framework",
+				"${BUILT_PRODUCTS_DIR}/GTMSessionFetcher/GTMSessionFetcher.framework",
+				"${BUILT_PRODUCTS_DIR}/GoogleUtilities/GoogleUtilities.framework",
+				"${BUILT_PRODUCTS_DIR}/IQKeyboardManagerSwift/IQKeyboardManagerSwift.framework",
+				"${BUILT_PRODUCTS_DIR}/Kingfisher/Kingfisher.framework",
+				"${BUILT_PRODUCTS_DIR}/Protobuf/Protobuf.framework",
+				"${BUILT_PRODUCTS_DIR}/gRPC-C++/grpcpp.framework",
+				"${BUILT_PRODUCTS_DIR}/gRPC-Core/grpc.framework",
+				"${BUILT_PRODUCTS_DIR}/leveldb-library/leveldb.framework",
+				"${BUILT_PRODUCTS_DIR}/nanopb/nanopb.framework",
+				"${BUILT_PRODUCTS_DIR}/CropViewController/CropViewController.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/openssl_grpc.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CodableFirebase.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GTMSessionFetcher.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GoogleUtilities.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/IQKeyboardManagerSwift.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Kingfisher.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Protobuf.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/grpcpp.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/grpc.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/leveldb.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/nanopb.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CropViewController.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-eCommerceAdmin/Pods-eCommerceAdmin-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A93D4FB19597513219F311FA /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-eCommerce/Pods-eCommerce-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
+				"${BUILT_PRODUCTS_DIR}/BoringSSL-GRPC/openssl_grpc.framework",
+				"${BUILT_PRODUCTS_DIR}/CodableFirebase/CodableFirebase.framework",
+				"${BUILT_PRODUCTS_DIR}/GTMSessionFetcher/GTMSessionFetcher.framework",
+				"${BUILT_PRODUCTS_DIR}/GoogleUtilities/GoogleUtilities.framework",
+				"${BUILT_PRODUCTS_DIR}/IQKeyboardManagerSwift/IQKeyboardManagerSwift.framework",
+				"${BUILT_PRODUCTS_DIR}/Kingfisher/Kingfisher.framework",
+				"${BUILT_PRODUCTS_DIR}/Protobuf/Protobuf.framework",
+				"${BUILT_PRODUCTS_DIR}/Stripe/Stripe.framework",
+				"${BUILT_PRODUCTS_DIR}/gRPC-C++/grpcpp.framework",
+				"${BUILT_PRODUCTS_DIR}/gRPC-Core/grpc.framework",
+				"${BUILT_PRODUCTS_DIR}/leveldb-library/leveldb.framework",
+				"${BUILT_PRODUCTS_DIR}/nanopb/nanopb.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/openssl_grpc.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CodableFirebase.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GTMSessionFetcher.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GoogleUtilities.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/IQKeyboardManagerSwift.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Kingfisher.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Protobuf.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Stripe.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/grpcpp.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/grpc.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/leveldb.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/nanopb.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-eCommerce/Pods-eCommerce-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B8A3DC81417656E364AC705B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-eCommerceAdmin-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		189E312722433C8600B5DB23 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				181D54292246AC27007573ED /* Extensions.swift in Sources */,
 				189E313122433C8600B5DB23 /* ViewController.swift in Sources */,
+				189E316522447DFA00B5DB23 /* RegisterVC.swift in Sources */,
+				189E316322447DDD00B5DB23 /* loginVC.swift in Sources */,
+				181D542E2246BD92007573ED /* RoundedViews.swift in Sources */,
 				189E312F22433C8600B5DB23 /* AppDelegate.swift in Sources */,
+				181D542B2246BA32007573ED /* Constants.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -376,6 +629,7 @@
 		};
 		189E313E22433C8800B5DB23 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56B2868F6EF0737E6C206969 /* Pods-eCommerce.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -394,6 +648,7 @@
 		};
 		189E313F22433C8800B5DB23 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1BF3488EFCD13E55C6095437 /* Pods-eCommerce.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -412,6 +667,7 @@
 		};
 		189E315422433D1400B5DB23 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D72FF2FB74D2985CD1AC44E8 /* Pods-eCommerceAdmin.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -430,6 +686,7 @@
 		};
 		189E315522433D1400B5DB23 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 461E3B04A8CAF82CBA367E59 /* Pods-eCommerceAdmin.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
