@@ -1,13 +1,14 @@
 # Uncomment the next line to define a global platform for your project
-# platform :ios, '9.0'
+platform :ios, '10.0'
 
 
 def shared_pods
-    pod 'Firebase/Core'
-    pod 'Firebase/Auth'
-    pod 'Firebase/Firestore'
-    pod 'Firebase/Storage'
-    pod 'IQKeyboardManagerSwift'
+    pod 'Firebase/Core', '6.1.0'
+    pod 'Firebase/Auth', '6.1.0'
+    pod 'Firebase/Firestore', '6.1.0'
+    pod 'Firebase/Storage', '6.1.0'
+    pod 'Firebase/Functions', '6.1.0'
+    pod 'IQKeyboardManagerSwift', '6.3.0'
     pod 'Kingfisher', '~> 4.0'
     pod 'CodableFirebase'
 end
@@ -20,8 +21,8 @@ target 'eCommerce' do
 
   # Pods for eCommerce
     shared_pods
-    pod 'Stripe'
-    pod 'Alamofire'
+    pod 'Stripe', '15.0.1'
+    # pod 'Alamofire'
 
 end
 
@@ -31,6 +32,6 @@ target 'eCommerceAdmin' do
 
   # Pods for eCommerceAdmin
     shared_pods
-    pod 'CropViewController'
+    
 
 end

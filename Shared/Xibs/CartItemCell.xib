@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="CartItemCell" rowHeight="100" id="KGk-i7-Jjw" customClass="CartItemCell" customModule="eCommerce" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="318" height="88"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="318" height="87.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="TDa-Nv-P00" customClass="RoundedShadowView" customModule="eCommerce" customModuleProvider="target">
+                        <rect key="frame" x="8" y="8" width="302" height="71.5"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="aerial_2" translatesAutoresizingMaskIntoConstraints="NO" id="GNx-Z0-Izt" customClass="RoundedImageView" customModule="eCommerce" customModuleProvider="target">
+                                <rect key="frame" x="8" y="8" width="55.5" height="55.5"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="GNx-Z0-Izt" secondAttribute="height" multiplier="1:1" id="QAd-KE-rAE"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MUO-MZ-al7">
+                                <rect key="frame" x="257" y="21" width="33" height="30"/>
+                                <state key="normal" title=" " image="red_trash"/>
+                                <connections>
+                                    <action selector="removeItemClicked:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="FPr-1h-NMh"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Product Title $ 99.99" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NIs-Nv-hpe">
+                                <rect key="frame" x="71" y="27.5" width="124.5" height="17"/>
+                                <fontDescription key="fontDescription" name="Futura-Medium" family="Futura" pointSize="13"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="NIs-Nv-hpe" firstAttribute="leading" secondItem="GNx-Z0-Izt" secondAttribute="trailing" constant="7.5" id="2tq-tY-dZ5"/>
+                            <constraint firstItem="MUO-MZ-al7" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="NIs-Nv-hpe" secondAttribute="trailing" constant="18" id="4cN-bQ-xgO"/>
+                            <constraint firstAttribute="trailing" secondItem="MUO-MZ-al7" secondAttribute="trailing" constant="12" id="QVR-OJ-rgG"/>
+                            <constraint firstItem="GNx-Z0-Izt" firstAttribute="leading" secondItem="TDa-Nv-P00" secondAttribute="leading" constant="8" id="Yao-lK-GaP"/>
+                            <constraint firstItem="MUO-MZ-al7" firstAttribute="centerY" secondItem="TDa-Nv-P00" secondAttribute="centerY" id="fw8-XA-1jD"/>
+                            <constraint firstItem="GNx-Z0-Izt" firstAttribute="top" secondItem="TDa-Nv-P00" secondAttribute="top" constant="8" id="h5E-ay-XGl"/>
+                            <constraint firstItem="NIs-Nv-hpe" firstAttribute="centerY" secondItem="TDa-Nv-P00" secondAttribute="centerY" id="jg4-si-z6B"/>
+                            <constraint firstAttribute="bottom" secondItem="GNx-Z0-Izt" secondAttribute="bottom" constant="8" id="yPB-Xx-ghu"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="TDa-Nv-P00" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="5rX-oa-Slo"/>
+                    <constraint firstItem="TDa-Nv-P00" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="8" id="FwK-zy-lhq"/>
+                    <constraint firstAttribute="trailing" secondItem="TDa-Nv-P00" secondAttribute="trailing" constant="8" id="GCR-F9-6eh"/>
+                    <constraint firstAttribute="bottom" secondItem="TDa-Nv-P00" secondAttribute="bottom" constant="8" id="Ghe-4W-wCY"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="productImg" destination="GNx-Z0-Izt" id="Gtk-52-DMY"/>
+                <outlet property="productTitleLbl" destination="NIs-Nv-hpe" id="E3n-yY-VDV"/>
+                <outlet property="removeItemBtn" destination="MUO-MZ-al7" id="qCz-mu-nAu"/>
+            </connections>
+            <point key="canvasLocation" x="34.782608695652179" y="34.821428571428569"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="aerial_2" width="1000" height="1778"/>
+        <image name="red_trash" width="28" height="30"/>
+    </resources>
+</document>

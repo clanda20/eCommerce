@@ -55,22 +55,71 @@ class RegisterVC: UIViewController, UITextFieldDelegate {
     }
     
     @IBAction func registerClicked(_ sender: Any) {
-        guard let email = emailTxt.text,  email.isNOtEmpty, /*!email.isEmpty,*/
-            let username = usernameTxt.text, username.isNOtEmpty /*!username.isEmpty*/,
-            let password = passwordTxt.text, password.isNOtEmpty else {return}
+        guard let email = emailTxt.text,  email.isNotEmpty, /*!email.isEmpty,*/
+            let username = usernameTxt.text, username.isNotEmpty /*!username.isEmpty*/,
+            let password = passwordTxt.text, password.isNotEmpty else {
+                simpleAlert(title: "Error", msg: "Please fill out all fields.")
+                return
+        }
+        
+        guard let confirmPass = confirmPassTxt.text, confirmPass == password else {
+            simpleAlert(title: "Error", msg: "Passwords do not match.")
+            return
+        }
         
         activityIndicator.startAnimating()
         
-        Auth.auth().createUser(withEmail: email, password: password) { authResult, error in
+//        Auth.auth().createUser(withEmail: email, password: password) { (result, error) in
+//            if let error = error{
+//            debugPrint(error)
+//                Auth.auth().handleFireAuthError(error: error, vc: self)
+//                return
+//            }
+//
+//            guard let firUser = result?.user else { return }
+//            let artUser = User.init(id: firUser.uid, email: email, username: username, stripedId: "")
+//
+//            // upload to firestore
+//            self.createFirestoreUser(user: artUser)
+//        }
+        
+        guard let authUser = Auth.auth().currentUser else {
+            return
+        }
+
+        let credential = EmailAuthProvider.credential(withEmail: email, password: password)
+        authUser.linkAndRetrieveData(with: credential) { (result, error) in
             if let error = error {
                 debugPrint(error)
+               Auth.auth().handleFireAuthError(error: error, vc: self)
                 return
             }
-            self.activityIndicator.stopAnimating()
+            guard let firUser = result?.user else { return }
+                let artUser = User.init(id: firUser.uid, email: email, username: username, stripeId: "")
             
-            print("Successfully registerd new user.")
+                        // upload to firestore
+                self.createFirestoreUser(user: artUser)
         }
+        
     }
     
-
+    func createFirestoreUser(user: User){
+        // Step 1: Create document reference
+        let newUserRef = Firestore.firestore().collection("users").document(user.id)
+        
+        // Step 2: Create model data
+        let data = User.modelToData(user: user)
+        
+        // Step 3: Upload to Firestore.
+        newUserRef.setData(data) { (error) in
+            if let error = error {
+                Auth.auth().handleFireAuthError(error: error, vc: self)
+                debugPrint("Unable to upload new user document: \(error.localizedDescription)")
+            } else {
+                self.dismiss(animated: true, completion: nil)
+            }
+            self.activityIndicator.stopAnimating()
+        }
+        
+    }
 }
