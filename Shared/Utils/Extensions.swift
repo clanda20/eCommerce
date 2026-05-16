@@ -7,7 +7,6 @@
 //
 
 import UIKit
-import Firebase
 
 
 extension String {
@@ -44,4 +43,3 @@ extension Int {
     }
 }
    
-

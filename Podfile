@@ -1,37 +1,45 @@
-# Uncomment the next line to define a global platform for your project
-platform :ios, '10.0'
+platform :ios, '15.0'
 
+inhibit_all_warnings!
 
-def shared_pods
-    pod 'Firebase/Core', '6.1.0'
-    pod 'Firebase/Auth', '6.1.0'
-    pod 'Firebase/Firestore', '6.1.0'
-    pod 'Firebase/Storage', '6.1.0'
-    pod 'Firebase/Functions', '6.1.0'
-    pod 'IQKeyboardManagerSwift', '6.3.0'
-    pod 'Kingfisher', '~> 4.0'
-    pod 'CodableFirebase'
+firebase_version = '12.13.0'
+
+def shared_pods(firebase_version)
+    pod 'Firebase/CoreOnly', firebase_version
+    pod 'Firebase/Auth', firebase_version
+    pod 'Firebase/Firestore', firebase_version
+    pod 'Firebase/Storage', firebase_version
+    pod 'Firebase/Functions', firebase_version
+    pod 'Kingfisher', '8.9.0'
+
+    pod 'FirebaseAppCheckInterop', firebase_version, :modular_headers => true
+    pod 'FirebaseAuthInterop', firebase_version, :modular_headers => true
+    pod 'FirebaseCoreInternal', firebase_version, :modular_headers => true
+    pod 'FirebaseFirestoreInternal', firebase_version, :modular_headers => true
+    pod 'FirebaseMessagingInterop', firebase_version, :modular_headers => true
+    pod 'GoogleUtilities', '8.1.0', :modular_headers => true
+    pod 'RecaptchaInterop', '101.0.0', :modular_headers => true
 end
 
-
-
 target 'eCommerce' do
-  # Comment the next line if you're not using Swift and don't want to use dynamic frameworks
-  use_frameworks!
-
-  # Pods for eCommerce
-    shared_pods
-    pod 'Stripe', '15.0.1'
-    # pod 'Alamofire'
-
+    shared_pods(firebase_version)
 end
 
 target 'eCommerceAdmin' do
-  # Comment the next line if you're not using Swift and don't want to use dynamic frameworks
-  use_frameworks!
+    shared_pods(firebase_version)
+    pod 'IQKeyboardManagerSwift', '8.0.1'
+end
 
-  # Pods for eCommerceAdmin
-    shared_pods
-    
+post_install do |installer|
+    installer.pods_project.targets.each do |target|
+        target.build_configurations.each do |config|
+            config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+        end
+    end
 
+    Dir.glob(File.join(__dir__, 'Pods/Target Support Files/Pods-*/*.xcconfig')).each do |path|
+        contents = File.read(path)
+        contents = contents.gsub(' -weak_framework "FirebaseFirestoreInternal"', '')
+        File.write(path, contents)
+    end
 end

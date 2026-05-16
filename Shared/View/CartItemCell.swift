@@ -7,8 +7,9 @@
 //
 
 import UIKit
+import Kingfisher
 
-protocol CartItemDelegate : class {
+protocol CartItemDelegate: AnyObject {
     func removeItem(product: Product)
 }
 

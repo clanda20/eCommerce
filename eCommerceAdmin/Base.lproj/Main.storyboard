@@ -331,7 +331,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="bg_cat3" width="1500" height="1875"/>
+        <image name="bg_cat3" width="197" height="359"/>
         <image name="camera" width="480" height="240"/>
     </resources>
     <inferredMetricsTieBreakers>

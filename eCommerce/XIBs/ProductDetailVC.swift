@@ -7,6 +7,7 @@
 //
 
 import UIKit
+import Kingfisher
 
 class ProductDetailVC: UIViewController {
     @IBOutlet weak var productImg: UIImageView!

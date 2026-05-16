@@ -6,7 +6,8 @@
 //  Copyright © 2019 christian landa. All rights reserved.
 //
 
-import Firebase
+import FirebaseAuth
+import FirebaseFirestore
 
 extension Firestore {
     var categories: Query{

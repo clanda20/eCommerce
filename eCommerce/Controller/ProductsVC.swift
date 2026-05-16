@@ -21,19 +21,36 @@ class ProductsVC: UIViewController, ProductCellDelegate{
     var products = [Product]()
     var category: Category!
     var db: Firestore!
-    var listener: ListenerRegistration!
+    var listener: ListenerRegistration?
     var showFavorites = false 
+    private lazy var emptyStateLabel: UILabel = {
+        let label = UILabel()
+        label.textAlignment = .center
+        label.numberOfLines = 0
+        label.font = UIFont(name: "Futura-Medium", size: 18)
+        label.textColor = AppColors.Blue
+        return label
+    }()
     
     override func viewDidLoad() {
         super.viewDidLoad()
         db = Firestore.firestore()
+        title = showFavorites ? "Favorites" : category.name
         tableView.delegate = self
         tableView.dataSource = self
+        tableView.tableFooterView = UIView()
+        tableView.backgroundView = emptyStateLabel
+        updateEmptyState()
         
         tableView.register(UINib(nibName: Identifiers.ProductCell, bundle: nil), forCellReuseIdentifier: Identifiers.ProductCell)
         setProductsListener()
 
         
+    }
+
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        listener?.remove()
     }
     
 
@@ -48,32 +65,27 @@ class ProductsVC: UIViewController, ProductCellDelegate{
         }
 
         listener = ref.addSnapshotListener({ (snap, error) in
-      //listener = db.products.whereField("category", isEqualTo: category.id).order(by: "timeStamp", descending: true).addSnapshotListener({ (snap, error) in
-         
-//        guard let snap = snap?.documentChanges else {
-//            print("Error fetching document: \(error!.localizedDescription)")
-//            return
-//        }
             if let error = error {
                 debugPrint(error.localizedDescription)
+                self.updateEmptyState()
+                return
             }
-        snap?.documentChanges.forEach({ (change) in
-        //snap.forEach({ (change) in
-          
-                
-                let data = change.document.data()
-                let product = Product.init(data: data)
-                
-                switch change.type {
-                case .added:
-                    self.onDocumentAdded(change: change, product: product)
-                case .modified:
-                    self.onDocumentModified(change: change, product: product)
-                case .removed:
-                    self.onDocumentRemoved(change: change)
-                }
-            })
+
+            self.products = snap?.documents.map { Product(data: $0.data()) } ?? []
+            self.tableView.reloadData()
+            self.updateEmptyState()
         })
+    }
+
+    private func updateEmptyState() {
+        if showFavorites {
+            emptyStateLabel.text = "No favorites yet."
+        } else {
+            let categoryName = category?.name ?? "this category"
+            emptyStateLabel.text = "No products in \(categoryName) yet."
+        }
+
+        emptyStateLabel.isHidden = !products.isEmpty
     }
     func productFavorited(product: Product) {
         
@@ -100,42 +112,6 @@ class ProductsVC: UIViewController, ProductCellDelegate{
 }
 
 extension ProductsVC: UITableViewDelegate, UITableViewDataSource{
-    
-    func onDocumentAdded(change: DocumentChange, product: Product){
-        let newIndex = Int(change.newIndex)
-        products.insert(product, at: newIndex)
-       // collectionView.insertItems(at: [IndexPath(row: newIndex, section:0)])
-        tableView.insertRows(at: [IndexPath(row: newIndex, section: 0)], with: .fade)
-    }
-    
-    func onDocumentModified(change: DocumentChange, product: Product){
-        if change.newIndex == change.oldIndex{
-            // Item changed, but remained in the same position
-            let index = Int(change.newIndex)
-            products[index] = product
-            tableView.reloadRows(at: [IndexPath(row: index, section: 0)], with: .fade)
-            //collectionView.reloadItems(at: [IndexPath(row: index, section: 0)])
-        }else{
-            // Item changed and changed position
-            let oldIndex = Int(change.oldIndex)
-            let newIndex = Int(change.newIndex)
-            products.remove(at: oldIndex)
-            products.insert(product, at: newIndex)
-            
-           // collectionView.moveItem(at: IndexPath(row: oldIndex, section: 0), to: IndexPath(row: newIndex, section: 0))
-            tableView.moveRow(at: IndexPath(row: oldIndex, section: 0), to: IndexPath(row: newIndex, section: 0))
-        }
-        
-    }
-    
-    func onDocumentRemoved(change: DocumentChange){
-        let oldIndex = Int(change.oldIndex)
-        products.remove(at: oldIndex)
-        //collectionView.deleteItems(at: [IndexPath(item: oldIndex, section: 0)])
-        tableView.deleteRows(at: [IndexPath(row: oldIndex, section: 0)], with: .automatic)
-    }
-
-    
     
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return products.count

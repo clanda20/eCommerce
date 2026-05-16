@@ -9,7 +9,7 @@
 import UIKit
 import Kingfisher
 
-protocol ProductCellDelegate : class {
+protocol ProductCellDelegate: AnyObject {
     func productFavorited(product: Product)
     func productAddToCart(product: Product)
 }

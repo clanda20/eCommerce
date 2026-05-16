@@ -7,7 +7,8 @@
 //
 
 import UIKit
-import Firebase
+import FirebaseAuth
+import FirebaseFirestore
 
 class RegisterVC: UIViewController, UITextFieldDelegate {
 
@@ -88,7 +89,7 @@ class RegisterVC: UIViewController, UITextFieldDelegate {
         }
 
         let credential = EmailAuthProvider.credential(withEmail: email, password: password)
-        authUser.linkAndRetrieveData(with: credential) { (result, error) in
+        authUser.link(with: credential) { (result, error) in
             if let error = error {
                 debugPrint(error)
                Auth.auth().handleFireAuthError(error: error, vc: self)
